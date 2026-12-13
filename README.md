@@ -1,4 +1,4 @@
-I'm working on [Fuz](https://www.fuz.dev/) ([@fuzdev](https://github.com/fuzdev)), free software for human agency
+I'm working on [Fuz](https://www.fuz.dev/) ([intro post](https://www.fuz.dev/blog/1-fuz-is-a-free-software-stack-for-human-agency), [@fuzdev](https://github.com/fuzdev)), free software for human agency
 
 ### apps
 
